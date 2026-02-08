@@ -1,5 +1,7 @@
 # Добро пожаловать!
 Вы на странице Wiki, посвящённой прототипу моей игры "Лабиринт Минотавра". <br>
 Welcome to the MinotaurLabyrinth wiki! <br>
-<img width="1920" height="1080" alt="арт" src="https://github.com/user-attachments/assets/e1eb3c3a-1559-4112-b891-20e401111e08" /> <br>
+Ознакомиться с геймплеем игры можно по qr-коду:
+<img width="2166" height="2166" alt="qr-code (видео геймплея)" src="https://github.com/user-attachments/assets/b425dd85-bc79-44ba-a930-cb545e9d5180" />
+
 
